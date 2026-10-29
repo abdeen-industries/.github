@@ -13,13 +13,13 @@
 
 ---
 
-Abdeen Industries is a software development and cybersecurity company. We started it because building good software and securing it shouldn’t be separate jobs: you can’t write reliable code without understanding how it might fail or be misused.
+Abdeen Industries builds and runs software products across education, community and fashion. We take on commissioned builds, lead technology within existing organizations, co-found companies and work with other companies through joint ventures.
 
 ## Sites
 
 | Site                                           | What you’ll find                                      |
 | ---------------------------------------------- | ----------------------------------------------------- |
-| [abdeen.industries](https://abdeen.industries) | Software development and cybersecurity                |
+| [abdeen.industries](https://abdeen.industries) | Software engineering                                  |
 | [abdeen.dev](https://abdeen.dev)               | Open-source software and experiments from Abdeen Labs |
 
 ## Source

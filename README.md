@@ -1,6 +1,6 @@
 # .github
 
-Organization profile for **Abdeen Industries**, the software development and cybersecurity company. `profile/README.md` renders on [github.com/abdeen-industries](https://github.com/abdeen-industries).
+Organization profile for **Abdeen Industries**, the software engineering company. `profile/README.md` renders on [github.com/abdeen-industries](https://github.com/abdeen-industries).
 
 `profile/assets/` contains the Industries lockup and mark.
 
