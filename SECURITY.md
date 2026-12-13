@@ -1,10 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdeen-industries/.github/main/profile/assets/lockup-horizontal-chalk.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abdeen-industries/.github/main/profile/assets/lockup-horizontal-carbon.svg">
-  <img src="https://raw.githubusercontent.com/abdeen-industries/.github/main/profile/assets/lockup-horizontal-chalk.svg" alt="Abdeen Industries" width="300" height="50">
-</picture>
+<img src="https://raw.githubusercontent.com/abdeen-industries/.github/main/profile/assets/lockup-horizontal-red.svg" alt="Abdeen Industries" width="300" height="50">
 
 </div>
 
@@ -41,10 +37,6 @@ Good-faith research conducted within this policy is welcome and will not be met 
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdeen-industries/.github/main/profile/assets/mark-chalk.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abdeen-industries/.github/main/profile/assets/mark-carbon.svg">
-  <img src="https://raw.githubusercontent.com/abdeen-industries/.github/main/profile/assets/mark-chalk.svg" alt="Abdeen Industries mark" width="47" height="40">
-</picture>
+<img src="https://raw.githubusercontent.com/abdeen-industries/.github/main/profile/assets/mark-red.svg" alt="Abdeen Industries mark" width="47" height="40">
 
 </div>

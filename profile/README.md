@@ -1,11 +1,7 @@
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/lockup-horizontal-chalk.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/lockup-horizontal-carbon.svg">
-  <img src="assets/lockup-horizontal-chalk.svg" alt="Abdeen Industries" width="300" height="50">
-</picture>
+<img src="assets/lockup-horizontal-red.svg" alt="Abdeen Industries" width="300" height="50">
 
 **Ideas into industry.**
 
@@ -28,10 +24,6 @@ Abdeen Labs is our open-source and experimental division. Its apps, tools, and l
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/mark-chalk.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/mark-carbon.svg">
-  <img src="assets/mark-chalk.svg" alt="Abdeen Industries mark" width="47" height="40">
-</picture>
+<img src="assets/mark-red.svg" alt="Abdeen Industries mark" width="47" height="40">
 
 </div>
