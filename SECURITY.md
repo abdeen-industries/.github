@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/abdeen-industries/.github/main/profile/assets/lockup-horizontal-red.svg" alt="Abdeen Industries" width="300" height="50">
+<img src="https://raw.githubusercontent.com/abdeen-industries/.github/main/profile/assets/lockup-horizontal-red.svg" alt="Abdeen Industries" width="244">
 
 </div>
 

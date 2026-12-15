@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/lockup-horizontal-red.svg" alt="Abdeen Industries" width="300" height="50">
+<img src="assets/lockup-horizontal-red.svg" alt="Abdeen Industries" width="244">
 
 **Ideas into industry.**
 
