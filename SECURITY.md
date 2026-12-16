@@ -1,10 +1,8 @@
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/abdeen-industries/.github/main/profile/assets/lockup-horizontal-red.svg" alt="Abdeen Industries" width="244">
-
-</div>
-
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdeen-industries/.github/main/profile/assets/banner-github-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abdeen-industries/.github/main/profile/assets/banner-github-light.svg">
+  <img src="https://raw.githubusercontent.com/abdeen-industries/.github/main/profile/assets/banner-github-dark.svg" alt="Abdeen Industries — Ideas into industry." width="100%">
+</picture>
 
 # Security Policy
 
@@ -32,11 +30,3 @@ Every repository in this organization and abdeen.industries.
 Abdeen Labs software, abdeen.dev and the repositories at [github.com/abdeen-labs](https://github.com/abdeen-labs) follow the [Abdeen Labs security policy](https://github.com/abdeen-labs/.github/blob/main/SECURITY.md).
 
 Good-faith research conducted within this policy is welcome and will not be met with legal action.
-
----
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/abdeen-industries/.github/main/profile/assets/mark-red.svg" alt="Abdeen Industries mark" width="47" height="40">
-
-</div>
